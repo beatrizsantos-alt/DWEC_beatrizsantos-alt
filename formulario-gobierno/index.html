@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro en la Sede Electrónica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="contenedor">
+    <h1>Registro en la Sede Electrónica</h1>
+    <p class="introduccion">Formulario de registro de usuario. Los campos marcados con asterisco son obligatorios.</p>
+
+    <form id="formulario" novalidate onsubmit="return validarFormulario(event)">
+        <fieldset>
+            <legend>Datos del usuario</legend>
+
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej.: María">
+            <span class="error" id="errorNombre"></span>
+
+            <label for="apellido1">Primer apellido *</label>
+            <input type="text" id="apellido1" name="apellido1" placeholder="Ej.: García">
+            <span class="error" id="errorApellido1"></span>
+
+            <label for="apellido2">Segundo apellido</label>
+            <input type="text" id="apellido2" name="apellido2" placeholder="Ej.: López">
+
+            <label for="fechaNacimiento">Fecha de nacimiento *</label>
+            <input type="text" id="fechaNacimiento" name="fechaNacimiento" placeholder="dd/mm/aaaa">
+            <span class="error" id="errorFecha"></span>
+
+            <label for="tipoDocumento">Tipo de documento *</label>
+            <select id="tipoDocumento" name="tipoDocumento">
+                <option value="DNI">DNI</option>
+                <option value="NIE">NIE</option>
+            </select>
+
+            <label for="documento">Número de documento *</label>
+            <input type="text" id="documento" name="documento" placeholder="Ej.: 12345678Z">
+            <span class="error" id="errorDocumento"></span>
+
+            <div class="aviso">Este identificador se utilizará como usuario de acceso a la Sede electrónica.</div>
+
+            <label for="soporte">Número de soporte / IDESP / IXESP *</label>
+            <input type="text" id="soporte" name="soporte" placeholder="Ej.: ABC123456">
+            <span class="error" id="errorSoporte"></span>
+            <div class="aviso">
+                Si seleccionas DNI deberás informar el IDESP. Si seleccionas NIE deberás informar el IXESP.
+                Los datos personales deben coincidir con los de tu documento de identificación.
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Seguridad</legend>
+
+            <label for="contrasena">Contraseña *</label>
+            <input type="password" id="contrasena" name="contrasena" placeholder="Más de 12 caracteres">
+            <span class="error" id="errorContrasena"></span>
+
+            <label for="repetirContrasena">Repite la contraseña *</label>
+            <input type="password" id="repetirContrasena" name="repetirContrasena" placeholder="Repite tu contraseña">
+            <span class="error" id="errorRepetirContrasena"></span>
+            <p class="ayuda">Debe tener más de 12 caracteres, al menos un número y uno de estos símbolos: ! @ # % ^ &amp; *.</p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Datos de contacto</legend>
+
+            <label for="email">Correo electrónico *</label>
+            <input type="text" id="email" name="email" placeholder="nombre@ejemplo.com">
+            <span class="error" id="errorEmail"></span>
+
+            <label for="repetirEmail">Repite el correo electrónico *</label>
+            <input type="text" id="repetirEmail" name="repetirEmail" placeholder="nombre@ejemplo.com">
+            <span class="error" id="errorRepetirEmail"></span>
+
+            <label for="telefono">Teléfono móvil *</label>
+            <input type="text" id="telefono" name="telefono" placeholder="Ej.: 612345678">
+            <span class="error" id="errorTelefono"></span>
+            <div class="aviso">El correo electrónico y el teléfono móvil se utilizarán para recibir comunicaciones relativas a los trámites.</div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Declaraciones</legend>
+
+            <label class="checkbox">
+                <input type="checkbox" id="declaracion" name="declaracion">
+                Declaro que los datos que figuran en la solicitud de registro son ciertos.
+            </label>
+
+            <h3>Información importante sobre protección de datos</h3>
+            <p>Al enviar esta petición prestas tu consentimiento expreso al tratamiento de tus datos personales.</p>
+            <p><strong>Responsable:</strong> Subsecretaría de Educación y Formación Profesional.</p>
+            <p><strong>Finalidad:</strong> Registro de los ciudadanos en la sede electrónica del Ministerio para realizar trámites electrónicos.</p>
+            <p><strong>Destinatarios:</strong> No están previstos.</p>
+            <p><strong>Derechos:</strong> Acceso, rectificación, limitación del tratamiento, portabilidad, oposición y a no ser objeto de decisiones individualizadas.</p>
+
+            <label class="checkbox">
+                <input type="checkbox" id="consentimiento" name="consentimiento">
+                Doy mi consentimiento para el tratamiento de mis datos personales. *
+            </label>
+            <span class="error" id="errorDeclaraciones"></span>
+        </fieldset>
+
+        <div id="exito" class="exito"></div>
+        <button type="submit">Enviar formulario</button>
+    </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

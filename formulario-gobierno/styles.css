@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5f2e5;
+    margin: 20px;
+    color: #333;
+}
+
+.contenedor {
+    width: 700px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #426b4a;
+}
+
+.introduccion {
+    font-family: Georgia, serif;
+    color: red;
+    text-align: center;
+    font-size: 15px;
+}
+
+fieldset {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #b5cbb5;
+}
+
+legend {
+    color: #426b4a;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.checkbox input {
+    width: auto;
+}
+
+.aviso {
+    background-color: #edf6ed;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.error {
+    display: block;
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.exito {
+    display: none;
+    color: #155724;
+    background-color: #e5f4e8;
+    border: 1px solid #a9d6b2;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+button {
+    background-color: #628b68;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #426b4a;
+}
